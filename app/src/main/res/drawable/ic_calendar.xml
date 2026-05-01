@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="30dp"
+    android:tint="#144975"
+    android:viewportHeight="24"
+    android:viewportWidth="24"
+    android:width="40dp">
+
+    <!-- Calendar outline -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M19,3h-1V1h-2v2H8V1H6v2H5c-1.1,0-2,0.9-2,2v16c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V5c0-1.1-0.9-2-2-2zM19,21H5V8h14v13z"/>
+
+    <!-- Three dots inside -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M7,14a1.25,1.25 0,1 1,0-2.5 1.25,1.25 0,0 1,0 2.5zM12,14a1.25,1.25 0,1 1,0-2.5 1.25,1.25 0,0 1,0 2.5zM17,14a1.25,1.25 0,1 1,0-2.5 1.25,1.25 0,0 1,0 2.5z"/>
+</vector>
